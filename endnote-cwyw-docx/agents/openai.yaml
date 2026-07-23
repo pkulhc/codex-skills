@@ -1,0 +1,4 @@
+interface:
+  display_name: "EndNote CWYW for Word"
+  short_description: "Insert editable EndNote CWYW citations"
+  default_prompt: "Use $endnote-cwyw-docx to insert EndNote-linked citations and a dynamic bibliography into this Word manuscript."
