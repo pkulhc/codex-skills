@@ -1,0 +1,4 @@
+interface:
+  display_name: "Illustrator AI Figure Cleanup"
+  short_description: "Losslessly clean and standardize .ai scientific figures"
+  default_prompt: "Use $illustrator-ai-figure-cleanup to audit these .ai figures, fix split vertical/math labels and over-merged tick boxes, clean redundant white backgrounds and wrapper masks, and standardize publication typography."
